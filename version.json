@@ -1,14 +1,19 @@
 {
-    "latest":  "2.3.5",
-    "download_url":  "https://github.com/PIayer001/MeroSys/releases/download/v2.3.5/MeroSys-Setup-2.3.5.exe",
-    "sha256":  "CE5E6B634009985E4A44361803FA56457659FE48547968CC6B56712A7EB00027",
-    "release_date":  "2026-11-26",
+    "latest":  "2.3.6",
+    "download_url":  "https://github.com/PIayer001/MeroSys/releases/download/v2.3.6/MeroSys-Setup-2.3.6.exe",
+    "sha256":  "A31B0736580A4FACC894F630CD21FBD6E4613F53AC2C44EDADDF71E53DC09295",
+    "release_date":  "2026-11-29",
     "minimum_version":  "1.0.0",
     "file_size_mb":  66,
     "changelog":  [
-
+                      "✨ Interfaccia completamente disponibile in inglese",
+                      "🎨 Card Premium più compatte nella barra laterale"
                   ],
+    "changelog_en":  [
+                         "✨ Interface now fully available in English",
+                         "🎨 More compact Premium cards in the sidebar"
+                     ],
     "is_mandatory":  false,
-    "release_notes_url":  "https://github.com/PIayer001/MeroSys/releases/tag/v2.3.5",
-    "signature":  "rWa74Oh5Dli8FZpIAPEeWfmnWF0u3v5ijkEvX3EaCTJkIfbduWtvZdY/rxOXoSFEMMdFBzSw//NIJMJv/ohkYg=="
+    "release_notes_url":  "https://github.com/PIayer001/MeroSys/releases/tag/v2.3.6",
+    "signature":  "fRzPciE7BbQ5MdNwKlF8Vfs1lJG1aftt1cDbWJwd6uOKonFV94MX35p4nPVy5zSsOgD1mlj5ivtbRWrQIdhzvg=="
 }
