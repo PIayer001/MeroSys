@@ -6,12 +6,14 @@
     "minimum_version":  "1.0.0",
     "file_size_mb":  67,
     "changelog":  [
-                      "✨ Nuovo pannello Premium: il tuo MeroSys Score e cosa migliora Premium proprio sul tuo PC,💳 Prezzi nella tua valuta e pagamento diretto del piano scelto"
+                      "✨ Nuovo pannello Premium: il tuo MeroSys Score e cosa migliora Premium proprio sul tuo PC",
+                      "💳 Prezzi nella tua valuta e pagamento diretto del piano scelto"
                   ],
     "changelog_en":  [
-                         "✨ New Premium panel: your MeroSys Score and what Premium improves on your own PC,💳 Prices in your currency and direct checkout for the plan you pick"
+                         "✨ New Premium panel: your MeroSys Score and what Premium improves on your own PC",
+                         "💳 Prices in your currency and direct checkout for the plan you pick"
                      ],
     "is_mandatory":  false,
     "release_notes_url":  "https://github.com/PIayer001/MeroSys/releases/tag/v2.3.8",
-    "signature":  "jqhlCIES/+0BqbtsXJGcQho+2PjPfSxt2j+JTKEBhspx/Zl8BXQlnUYXNxhSXpO40qP4RVI24sTYRgnO1mByMQ=="
+    "signature":  "PLElc9iS0PMvyfz1yshDrvIHCzKhan4gF8me6E2qXrWTfnSEtl18UmWFszMGgOXkAYnwpqS57FsPXGa6S3qOCA=="
 }
