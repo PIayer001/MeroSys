@@ -1,19 +1,19 @@
 {
-    "latest":  "2.3.8",
-    "download_url":  "https://github.com/PIayer001/MeroSys/releases/download/v2.3.8/MeroSys-Setup-2.3.8.exe",
-    "sha256":  "D9BEA0D4E64862B1659B5385186B3A96BD70DE71160F4ED20CD404444E518F4A",
-    "release_date":  "2026-12-03",
+    "latest":  "2.3.9",
+    "download_url":  "https://github.com/PIayer001/MeroSys/releases/download/v2.3.9/MeroSys-Setup-2.3.9.exe",
+    "sha256":  "65CF1C892F2D7AA2AABDF8E505CB4AC845B1D29350BC2C5A643EB63D167DE4E4",
+    "release_date":  "2026-12-05",
     "minimum_version":  "1.0.0",
     "file_size_mb":  67,
     "changelog":  [
-                      "✨ Nuovo pannello Premium: il tuo MeroSys Score e cosa migliora Premium proprio sul tuo PC",
-                      "💳 Prezzi nella tua valuta e pagamento diretto del piano scelto"
+                      "✨ Nuova licenza A vita: un solo pagamento, nessun rinnovo",
+                      "💎 Il pulsante Premium apre direttamente i piani sul sito"
                   ],
     "changelog_en":  [
-                         "✨ New Premium panel: your MeroSys Score and what Premium improves on your own PC",
-                         "💳 Prices in your currency and direct checkout for the plan you pick"
+                         "✨ New Lifetime license: one payment, no renewals",
+                         "💎 The Premium button now opens the plans on the website"
                      ],
     "is_mandatory":  false,
-    "release_notes_url":  "https://github.com/PIayer001/MeroSys/releases/tag/v2.3.8",
-    "signature":  "PLElc9iS0PMvyfz1yshDrvIHCzKhan4gF8me6E2qXrWTfnSEtl18UmWFszMGgOXkAYnwpqS57FsPXGa6S3qOCA=="
+    "release_notes_url":  "https://github.com/PIayer001/MeroSys/releases/tag/v2.3.9",
+    "signature":  "Y9zsq9J2NKqjsPlMiVLIYokqsUhRJTeR3lWX3vi6//iRH1AU0tpKFkf36MTDH/zxgn+nFBZjCq+WptI64d+dJA=="
 }
