@@ -1,19 +1,19 @@
 {
-    "latest":  "2.3.9",
-    "download_url":  "https://github.com/PIayer001/MeroSys/releases/download/v2.3.9/MeroSys-Setup-2.3.9.exe",
-    "sha256":  "65CF1C892F2D7AA2AABDF8E505CB4AC845B1D29350BC2C5A643EB63D167DE4E4",
-    "release_date":  "2026-12-05",
+    "latest":  "2.4.0",
+    "download_url":  "https://github.com/PIayer001/MeroSys/releases/download/v2.4.0/MeroSys-Setup-2.4.0.exe",
+    "sha256":  "BC841C0F2A53509AF39BCA227F835F4040606F836AB69FCF96B7D9F89F0BBFD5",
+    "release_date":  "2026-12-11",
     "minimum_version":  "1.0.0",
     "file_size_mb":  67,
     "changelog":  [
-                      "✨ Nuova licenza A vita: un solo pagamento, nessun rinnovo",
-                      "💎 Il pulsante Premium apre direttamente i piani sul sito"
+                      "Aggiunto un avviso di conferma sul tweak Gaming Memory Large Pages",
+                      "Risolto un bug nell\u0027interfaccia della Home"
                   ],
     "changelog_en":  [
-                         "✨ New Lifetime license: one payment, no renewals",
-                         "💎 The Premium button now opens the plans on the website"
+                         "Added a confirmation alert to the Gaming Memory Large Pages tweak",
+                         "Fixed a bug in the Home UI"
                      ],
     "is_mandatory":  false,
-    "release_notes_url":  "https://github.com/PIayer001/MeroSys/releases/tag/v2.3.9",
-    "signature":  "Y9zsq9J2NKqjsPlMiVLIYokqsUhRJTeR3lWX3vi6//iRH1AU0tpKFkf36MTDH/zxgn+nFBZjCq+WptI64d+dJA=="
+    "release_notes_url":  "https://github.com/PIayer001/MeroSys/releases/tag/v2.4.0",
+    "signature":  "dR7b7YMNphH5Fv/w4/UviWXj4oGLxxT4/2QUSHpnE1YOfmhSRET8cZmpsSTsx6uFCZicAunr86AjrCOtEUBaTQ=="
 }
